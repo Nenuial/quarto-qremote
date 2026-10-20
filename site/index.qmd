@@ -19,7 +19,10 @@ page-layout: article
 :::
 
 ```{=html}
-<a href="https://apps.apple.com/app/id6819984818" class="qr-badge qr-hero-badge"><img src="images/app-store-badge-black.svg" alt="Download on the App Store"></a>
+<div class="qr-hero-badges">
+  <a href="https://apps.apple.com/app/id6819984818" class="qr-badge"><img src="images/app-store-badge-black.svg" alt="Download QRemote on the App Store"></a>
+  <a href="https://apps.apple.com/app/id6819985274" class="qr-badge"><img src="images/mac-app-store-badge-black.svg" alt="Download QRemote Relay on the Mac App Store"></a>
+</div>
 ```
 :::
 
@@ -100,15 +103,25 @@ No account, no cloud, no data collected: everything stays on your local network.
 
 ```{=html}
 <div class="qr-store">
-  <img src="images/logo.png" alt="" class="qr-store-icon">
-  <div class="qr-store-text">
-    <strong>QRemote for Quarto</strong>
-    <span>iPhone and Apple Watch · Free</span>
+  <div class="qr-store-row">
+    <img src="images/logo.png" alt="" class="qr-store-icon">
+    <div class="qr-store-text">
+      <strong>QRemote for Quarto</strong>
+      <span>iPhone and Apple Watch · Free</span>
+    </div>
+    <a href="https://apps.apple.com/app/id6819984818" class="qr-badge"><img src="images/app-store-badge-black.svg" alt="Download on the App Store"></a>
   </div>
-  <a href="https://apps.apple.com/app/id6819984818" class="qr-badge"><img src="images/app-store-badge-black.svg" alt="Download on the App Store"></a>
+  <div class="qr-store-row">
+    <img src="images/logo.png" alt="" class="qr-store-icon">
+    <div class="qr-store-text">
+      <strong>QRemote Relay</strong>
+      <span>Mac, in the menu bar · Free</span>
+    </div>
+    <a href="https://apps.apple.com/app/id6819985274" class="qr-badge"><img src="images/mac-app-store-badge-black.svg" alt="Download on the Mac App Store"></a>
+  </div>
 </div>
 ```
 
 ::: {.qr-note}
-QRemote Relay for Mac is coming soon to the App Store. The Quarto extension works on its own today, as a speaker-view timer.
+Without the apps, the Quarto extension works on its own, as a speaker-view timer.
 :::
