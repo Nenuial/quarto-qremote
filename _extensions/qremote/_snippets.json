@@ -1,0 +1,59 @@
+{
+  "QRemote: presentation header": {
+    "prefix": "header",
+    "body": [
+      "---",
+      "title: \"${1:My presentation}\"",
+      "format:",
+      "  revealjs:",
+      "    revealjs-plugins: [qremote]",
+      "---",
+      "",
+      "$0"
+    ],
+    "description": "YAML header of a reveal.js presentation with the QRemote plugin."
+  },
+  "QRemote: options": {
+    "prefix": "options",
+    "body": [
+      "qremote:",
+      "  default-timing: ${1:30}",
+      "  title-slide-standby: ${2|true,false|}",
+      "  speaker-view: ${3|true,false|}",
+      "  relay: ${4|\"http://localhost:8765\",false|}"
+    ],
+    "description": "QRemote options, at the top level of the YAML header: default time per slide, title slide not timed, countdown in the speaker view, address of QRemote Relay (false: no remote control)."
+  },
+  "QRemote: timed slide": {
+    "prefix": "slide",
+    "body": [
+      "## ${1:Title} {timing=\"${2:45}\"}",
+      "",
+      "$0"
+    ],
+    "description": "Slide with a time: seconds (45) or minutes (1:30, 2m, 1m30s)."
+  },
+  "QRemote: timed slide with notes": {
+    "prefix": "slide-notes",
+    "body": [
+      "## ${1:Title} {timing=\"${2:1:30}\"}",
+      "",
+      "${3:Content}",
+      "",
+      "::: {.notes}",
+      "${4:Notes, shown in the speaker view and on the iPhone}",
+      ":::",
+      "$0"
+    ],
+    "description": "Slide with a time and speaker notes, shown in the speaker view and on the iPhone remote."
+  },
+  "QRemote: standby slide": {
+    "prefix": "slide-standby",
+    "body": [
+      "## ${1:Title} {.standby}",
+      "",
+      "$0"
+    ],
+    "description": "Slide that is not timed, like the title slide: the presentation clock starts when you leave it."
+  }
+}
