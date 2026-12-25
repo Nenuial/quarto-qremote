@@ -1,0 +1,56 @@
+<!doctype html>
+<!-- Source of the repository's social preview (1200 x 630, exported at 2x). Build: ./build.sh -->
+<html lang="en">
+<meta charset="utf-8">
+<title>QRemote social preview</title>
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body {
+    width: 1200px; height: 630px; overflow: hidden; position: relative;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", system-ui, sans-serif;
+    color: #e0def4;
+    background: radial-gradient(900px 700px at 78% 45%, #3a3459 0%, #232136 55%, #191724 100%);
+  }
+  /* Echo of the countdown ring, behind the devices */
+  .halo { position: absolute; left: 625px; top: -75px; width: 780px; height: 780px; }
+  .text { position: absolute; left: 72px; top: 0; height: 630px; width: 580px;
+          display: flex; flex-direction: column; justify-content: center; }
+  .mark { display: flex; align-items: center; font-size: 118px; font-weight: 800; letter-spacing: -4px; line-height: 1; }
+  .mark svg { width: 122px; height: 122px; margin-right: 5px; transform: translateY(9px); flex: none; }
+  .tag { margin-top: 40px; font-size: 43px; line-height: 1.22; font-weight: 600; letter-spacing: -.6px; }
+  .tag em { font-style: normal; color: #c4a7e7; }
+  .for { margin-top: 30px; font-size: 27px; font-weight: 500; color: #9ccfd8; }
+  .phone { position: absolute; left: 700px; top: 56px; width: 316px; padding: 9px; border-radius: 54px;
+           background: #0b0a12; box-shadow: 0 0 0 2px #56526e, 0 30px 70px #0009; }
+  .phone img { display: block; width: 100%; border-radius: 45px; }
+  .watch { position: absolute; left: 912px; top: 262px; width: 232px; height: 274px; padding: 11px; border-radius: 68px;
+           background: #0b0a12; box-shadow: 0 0 0 2px #6e6a86, 0 24px 60px #000c; }
+  .watch img { display: block; width: 100%; }
+  .crown { position: absolute; left: 1144px; top: 330px; width: 9px; height: 46px; border-radius: 0 6px 6px 0; background: #6e6a86; }
+  .strap { position: absolute; left: 942px; width: 172px; background: #393552; box-shadow: 0 20px 50px #0009; }
+  .strap.t { top: 206px; height: 100px; box-shadow: none; clip-path: polygon(9% 0, 91% 0, 100% 100%, 0 100%);
+              -webkit-mask: linear-gradient(transparent, #000 75%); }
+  .strap.b { top: 500px; height: 140px; }
+</style>
+<svg class="halo" viewBox="0 0 780 780" fill="none" stroke-width="54" stroke-linecap="round">
+  <circle cx="390" cy="390" r="340" stroke="#44415a" stroke-opacity=".35"/>
+  <path d="M390 50 A340 340 0 0 1 690 230" stroke="#c4a7e7" stroke-opacity=".5"/>
+</svg>
+<div class="text">
+  <!-- Logo glyph as the Q of the name (paths of site/images/logo.svg) -->
+  <div class="mark"><svg viewBox="200 200 648 648" fill="none" stroke-width="92" stroke-linecap="round">
+    <defs>
+      <linearGradient id="r" x1="260" y1="230" x2="760" y2="800" gradientUnits="userSpaceOnUse"><stop stop-color="#9ccfd8"/><stop offset="1" stop-color="#c4a7e7"/></linearGradient>
+      <linearGradient id="t" x1="600" y1="600" x2="820" y2="820" gradientUnits="userSpaceOnUse"><stop stop-color="#eb6f92"/><stop offset="1" stop-color="#f6c177"/></linearGradient>
+    </defs>
+    <path d="M613.6 751.3A260 260 0 1 1 751.3 613.6" stroke="url(#r)"/>
+    <path d="M648 648L796 796" stroke="url(#t)"/>
+    <path d="M456 430V594L584 512Z" fill="#e0def4" stroke="#e0def4" stroke-width="40" stroke-linejoin="round"/>
+  </svg>Remote</div>
+  <p class="tag">Time every slide.<br><em>Present from your wrist.</em></p>
+  <p class="for">For Quarto reveal.js presentations</p>
+</div>
+<div class="phone"><img src="../../site/images/iphone-remote-dark.png" alt=""></div>
+<div class="strap t"></div><div class="strap b"></div><div class="crown"></div>
+<div class="watch"><img src="../../site/images/watch-steps.png" alt=""></div>
+</html>

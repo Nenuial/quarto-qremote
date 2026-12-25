@@ -1,0 +1,2 @@
+# Files that `quarto use template` must not copy into the new presentation
+site/
